@@ -1,15 +1,16 @@
 {
   stdenv,
   fetchFromGitHub,
-  meson,
   pkg-config,
+  meson,
+  ninja,
   cmake,
   vala,
-  wrapGAppsHook4,
   gtk4,
-  libgee,
   vte-gtk4,
+  libgee,
   json-glib,
+  wrapGAppsHook4,
   libsingularity,
   vetro,
 }:
@@ -27,17 +28,20 @@ stdenv.mkDerivation (finalAttrs: {
   nativeBuildInputs = [
     pkg-config
     meson
+    ninja
     vetro
     cmake
     vala
     wrapGAppsHook4
   ];
 
-  buildInputs = [
-    gtk4
-    vte-gtk4
-    json-glib
-    libgee
-    libsingularity
-  ];
+  buildInputs =
+    [
+      gtk4
+      vte-gtk4
+      json-glib
+      libgee
+      libsingularity
+    ]
+    ++ libsingularity.buildInputs;
 })
