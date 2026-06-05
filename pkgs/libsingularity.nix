@@ -23,8 +23,8 @@ stdenv.mkDerivation (finalAttrs: {
   src = fetchFromGitHub {
     owner = "singularityos-lab";
     repo = finalAttrs.pname;
-    rev = "db60bd92c5abb64b441c0f4c0112c9bcc00b034a";
-    hash = "sha256-A6s6y7HU+ybh0fNVlQ91+21o2ngJetIDncRJ/KSdByo=";
+    rev = "e4af08d7430e9728cf2e22cfcb99e3ffb931a6b1";
+    hash = "sha256-kPOALrcO1TLzRCwZCu3m9esmLA/LeZMGUOPmH9N1Wuo=";
   };
 
   nativeBuildInputs = [

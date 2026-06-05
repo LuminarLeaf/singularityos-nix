@@ -6,6 +6,7 @@
   ninja,
   cmake,
   vala,
+  glib,
   gtk4,
   libgee,
   wrapGAppsHook4,
@@ -19,8 +20,8 @@ stdenv.mkDerivation (finalAttrs: {
   src = fetchFromGitHub {
     owner = "singularityos-lab";
     repo = finalAttrs.pname;
-    rev = "5d0de92ab575e0a5ac3f35ccbcb1825d6f30c980";
-    hash = "sha256-MBy/vSsrLOWe7x983JjDeocgPjmALpYnyHkSqZ/Td0k=";
+    rev = "b21dc5bc88e840138ff1ec41007bc7c0b217b79a";
+    hash = "sha256-Wnvfgc1DIUjrxCYNOY9gDK0SNSVspN7NXCSWcRo5/0g=";
   };
 
   nativeBuildInputs = [
@@ -28,6 +29,7 @@ stdenv.mkDerivation (finalAttrs: {
     cmake
     ninja
     pkg-config
+    glib
     vala
     wrapGAppsHook4
     vetro
@@ -40,4 +42,8 @@ stdenv.mkDerivation (finalAttrs: {
       libsingularity
     ]
     ++ libsingularity.buildInputs;
+
+  postInstall = ''
+    glib-compile-schemas $out/share/glib-2.0/schemas
+  '';
 })
