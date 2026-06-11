@@ -1,0 +1,42 @@
+{
+  "libsingularity": {
+    "lastModified": 1781080399,
+    "narHash": "sha256-Y+CI3Mk8dmyCWooHxrKkm1bEhuSlivOjwnkPSEjfO2U=",
+    "owner": "singularityos-lab",
+    "repo": "libsingularity",
+    "rev": "ccfdf4661b0d3c80349435c209ec6855ba37db82",
+    "type": "github"
+  },
+  "nixpkgs": {
+    "lastModified": 1780930886,
+    "narHash": "sha256-rppURzHviaQN131F+nLiLdGfcb0uCd9gGP0E5+iw9MI=",
+    "owner": "NixOS",
+    "repo": "nixpkgs",
+    "rev": "8c3cede7ddc26bd659d2d383b5610efbd2c7a16e",
+    "type": "github"
+  },
+  "singularity-files": {
+    "lastModified": 1780990633,
+    "narHash": "sha256-EzeuZKfFFQ3SfbZbwdFhXw/EYk3zbqe8KfEEAjoMzZA=",
+    "owner": "singularityos-lab",
+    "repo": "singularity-files",
+    "rev": "bafc96318af018ce3a738533bf35993493e4c4f0",
+    "type": "github"
+  },
+  "singularity-leafs": {
+    "lastModified": 1780986835,
+    "narHash": "sha256-2B+gBgjyXOZMK8vWMgrPJxTLj70PBRUzBu32/dg31AA=",
+    "owner": "singularityos-lab",
+    "repo": "singularity-leafs",
+    "rev": "523b1ddfc3d087c4d6e106d4bca30d6577211755",
+    "type": "github"
+  },
+  "vetro": {
+    "lastModified": 1780574972,
+    "narHash": "sha256-BxAmyP6IqmqHEBmxKIRw0QMt14y/0CMOUab546xVYyQ=",
+    "owner": "singularityos-lab",
+    "repo": "vetro",
+    "rev": "0a7bd367676f67e1c15a304ba135fe6fecdbc604",
+    "type": "github"
+  }
+}

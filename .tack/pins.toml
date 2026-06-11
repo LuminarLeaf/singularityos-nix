@@ -1,0 +1,26 @@
+# tack pins. edit by hand or with tack add / rm / alias
+# nix reads pins.lock.json; this file drives tack update
+
+[shorturls]
+singularity = "github:singularityos-lab/{path}"
+
+[inputs]
+
+[inputs.nixpkgs]
+url = "github:NixOS/nixpkgs/nixpkgs-unstable"
+
+[inputs.libsingularity]
+url = "singularity:libsingularity"
+type = "fetch"
+
+[inputs.singularity-leafs]
+url = "singularity:singularity-leafs"
+type = "fetch"
+
+[inputs.singularity-files]
+url = "singularity:singularity-files"
+type = "fetch"
+
+[inputs.vetro]
+url = "singularity:vetro"
+type = "fetch"

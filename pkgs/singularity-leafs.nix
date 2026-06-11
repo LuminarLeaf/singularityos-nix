@@ -1,6 +1,6 @@
 {
+  inputs,
   stdenv,
-  fetchFromGitHub,
   pkg-config,
   meson,
   ninja,
@@ -17,14 +17,9 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "singularity-leafs";
-  version = "unstable-2026-06-02";
+  version = "unstable";
 
-  src = fetchFromGitHub {
-    owner = "singularityos-lab";
-    repo = finalAttrs.pname;
-    rev = "81110fa0a6353241af626f5a9b13569d8e4e04c1";
-    hash = "sha256-NIrPeb+4E9QoXpc96fJ58bRCNJOTgBYA8FAIevc7mOY=";
-  };
+  src = inputs.singularity-leafs;
 
   nativeBuildInputs = [
     pkg-config

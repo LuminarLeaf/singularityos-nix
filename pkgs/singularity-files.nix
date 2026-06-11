@@ -1,6 +1,6 @@
 {
+  inputs,
   stdenv,
-  fetchFromGitHub,
   pkg-config,
   meson,
   ninja,
@@ -15,14 +15,9 @@
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "singularity-files";
-  version = "unstable-2026-06-02";
+  version = "unstable";
 
-  src = fetchFromGitHub {
-    owner = "singularityos-lab";
-    repo = finalAttrs.pname;
-    rev = "b21dc5bc88e840138ff1ec41007bc7c0b217b79a";
-    hash = "sha256-Wnvfgc1DIUjrxCYNOY9gDK0SNSVspN7NXCSWcRo5/0g=";
-  };
+  src = inputs.singularity-files;
 
   nativeBuildInputs = [
     meson

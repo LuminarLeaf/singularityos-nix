@@ -1,6 +1,6 @@
 {
+  inputs,
   stdenv,
-  fetchFromGitHub,
   meson,
   ninja,
   pkg-config,
@@ -14,18 +14,13 @@
   json-glib,
   libpeas2,
   libsoup_3,
-  ...
+  sassc,
 }:
 stdenv.mkDerivation (finalAttrs: {
   pname = "libsingularity";
-  version = "unstable-2026-06-03";
+  version = "unstable";
 
-  src = fetchFromGitHub {
-    owner = "singularityos-lab";
-    repo = finalAttrs.pname;
-    rev = "e4af08d7430e9728cf2e22cfcb99e3ffb931a6b1";
-    hash = "sha256-kPOALrcO1TLzRCwZCu3m9esmLA/LeZMGUOPmH9N1Wuo=";
-  };
+  src = inputs.libsingularity;
 
   nativeBuildInputs = [
     meson
@@ -34,6 +29,7 @@ stdenv.mkDerivation (finalAttrs: {
     vala
     glib
     gobject-introspection
+    sassc
   ];
 
   buildInputs = [
